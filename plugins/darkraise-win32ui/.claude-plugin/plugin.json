@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "darkraise-win32ui",
+  "description": "Teaches coding agents to write Darkraise.Win32UI desktop code: tokens, the view builder, MVVM, markup, and what the framework cannot do.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Darkraise"
+  },
+  "homepage": "https://github.com/drai-plugins/marketplace/tree/main/plugins/darkraise-win32ui",
+  "repository": "https://github.com/drai-plugins/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "darkraise-win32ui",
+    "win32",
+    "direct2d",
+    "desktop",
+    "csharp",
+    "mvvm",
+    "design-system"
+  ]
+}

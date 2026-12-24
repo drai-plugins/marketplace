@@ -1,0 +1,16 @@
+{
+  "name": "darkraise-win32ui",
+  "version": "1.0.0",
+  "description": "Teaches coding agents to write Darkraise.Win32UI desktop code: tokens, the view builder, MVVM, markup, and what the framework cannot do.",
+  "author": {
+    "name": "Darkraise"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "shortDescription": "Write Darkraise.Win32UI desktop code",
+    "category": "Development",
+    "displayName": "darkraise-win32ui",
+    "developerName": "Darkraise",
+    "websiteURL": "https://github.com/drai-plugins/marketplace/tree/main/plugins/darkraise-win32ui"
+  }
+}

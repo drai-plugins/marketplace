@@ -1,0 +1,13 @@
+# Systems and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Worktrees of Claude Code's sessions
+.claude/worktrees/

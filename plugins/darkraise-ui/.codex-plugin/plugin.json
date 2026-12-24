@@ -1,0 +1,16 @@
+{
+  "name": "darkraise-ui",
+  "version": "1.0.0",
+  "description": "Teaches coding agents to write darkraise-ui React code: themes, style overrides, forms and layouts, with props read from the installed package.",
+  "author": {
+    "name": "Darkraise"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "shortDescription": "Write darkraise-ui React code",
+    "category": "Development",
+    "displayName": "darkraise-ui",
+    "developerName": "Darkraise",
+    "websiteURL": "https://github.com/drai-plugins/marketplace/tree/main/plugins/darkraise-ui"
+  }
+}

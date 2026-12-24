@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "darkraise-ui",
+  "description": "Teaches coding agents to write darkraise-ui React code: themes, style overrides, forms and layouts, with props read from the installed package.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Darkraise"
+  },
+  "homepage": "https://github.com/drai-plugins/marketplace/tree/main/plugins/darkraise-ui",
+  "repository": "https://github.com/drai-plugins/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "darkraise-ui",
+    "react",
+    "tailwind",
+    "design-system",
+    "theming",
+    "component-library"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "drai-plugins",
+  "description": "Plugins for Claude Code and Codex: planned development and two UI libraries.",
+  "owner": {
+    "name": "Darkraise",
+    "email": "quangtc94@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "dforge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/drai-plugins/dforge.git",
+        "path": "plugins/dforge",
+        "ref": "stable"
+      },
+      "description": "Plans work with you, has the plan reviewed, builds it in short sessions and reports each thing you asked for as done, not verified or missing.",
+      "category": "workflow",
+      "keywords": [
+        "planning",
+        "code-review",
+        "verification",
+        "mockups",
+        "handoff",
+        "debugging"
+      ]
+    },
+    {
+      "name": "dagents",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/drai-plugins/dagents.git",
+        "path": "plugins/dagents",
+        "ref": "stable"
+      },
+      "description": "Writes a plan of scored tasks, gives each to an agent on a model that fits its score, and has another agent review the result.",
+      "category": "workflow",
+      "keywords": [
+        "subagents",
+        "planning",
+        "code-review",
+        "model-selection",
+        "handoff"
+      ]
+    },
+    {
+      "name": "darkraise-ui",
+      "source": "./plugins/darkraise-ui",
+      "description": "Teaches coding agents to write darkraise-ui React code: themes, style overrides, forms and layouts, with props read from the installed package.",
+      "category": "development",
+      "keywords": [
+        "darkraise-ui",
+        "react",
+        "tailwind",
+        "design-system"
+      ]
+    },
+    {
+      "name": "darkraise-win32ui",
+      "source": "./plugins/darkraise-win32ui",
+      "description": "Teaches coding agents to write Darkraise.Win32UI desktop code: tokens, the view builder, MVVM, markup, and what the framework cannot do.",
+      "category": "development",
+      "keywords": [
+        "darkraise-win32ui",
+        "win32",
+        "csharp",
+        "design-system"
+      ]
+    }
+  ]
+}

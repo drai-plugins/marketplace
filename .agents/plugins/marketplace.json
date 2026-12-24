@@ -1,0 +1,60 @@
+{
+  "name": "drai-plugins",
+  "interface": {
+    "displayName": "drai-plugins"
+  },
+  "plugins": [
+    {
+      "name": "dforge",
+      "category": "Development",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/drai-plugins/dforge.git",
+        "path": "./plugins/dforge",
+        "ref": "stable"
+      }
+    },
+    {
+      "name": "dagents",
+      "category": "Development",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/drai-plugins/dagents.git",
+        "path": "./plugins/dagents",
+        "ref": "stable"
+      }
+    },
+    {
+      "name": "darkraise-ui",
+      "category": "Development",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/darkraise-ui"
+      }
+    },
+    {
+      "name": "darkraise-win32ui",
+      "category": "Development",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "source": {
+        "source": "local",
+        "path": "./plugins/darkraise-win32ui"
+      }
+    }
+  ]
+}

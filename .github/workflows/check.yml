@@ -1,0 +1,56 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to a pull request ends its older run. A run of main is never ended: it may release.
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  # Both lists, the pages, the commit messages, and a real install of every plugin in both apps, as people get them.
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - uses: ./.github/actions/claude-code
+        with: { version: latest }
+      - run: timeout 200s npm install --global @openai/codex@0.180.0
+      # A pull request's commits, or those of a push; every one where GitHub names none before them.
+      - run: timeout 280s node scripts/check.mjs --all --since "$SINCE"
+        env:
+          SINCE: ${{ github.event.pull_request.base.sha || github.event.before }}
+
+  # The two UI plugins, each with its own version and tag. dforge and dagents release themselves.
+  release:
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    concurrency:
+      group: release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - run: |
+          git config user.name 'Darkraise'
+          git config user.email 'quangtc94@gmail.com'
+          timeout 300s node scripts/release.mjs darkraise-ui darkraise-win32ui --checked "$GITHUB_SHA"
+        env:
+          GH_TOKEN: ${{ github.token }}
